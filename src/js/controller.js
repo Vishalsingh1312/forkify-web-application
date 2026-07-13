@@ -6,15 +6,7 @@ import resultsView from './views/resultsView.js';
 import paginationView from './views/paginationView.js';
 import bookMarksView from './views/bookMarksView.js';
 import addRecipeView from './views/addRecipeView.js';
-
-// import 'core-js/stable';
-// import 'regenerator-runtime/runtime';
-
 import { async } from 'regenerator-runtime';
-
-// if (module.hot) {
-//   module.hot.accept();
-// }
 
 const controlRecipe = async function () {
   try {
